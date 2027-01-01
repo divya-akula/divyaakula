@@ -30,6 +30,7 @@
     <nav id="primary-nav" aria-label="Main navigation">
       <a href="{{ '/' | relative_url }}#work">Work</a>
       <a href="{{ '/posts/' | relative_url }}" {% if page.url == '/posts/' %}aria-current="page"{% endif %}>Ideas</a>
+      <a href="{{ '/learning-lab/' | relative_url }}" {% if page.url contains '/learning-lab/' %}aria-current="page"{% endif %}>Learning Lab</a>
       <a href="{{ '/speaking/' | relative_url }}" {% if page.url == '/speaking/' %}aria-current="page"{% endif %}>Speaking</a>
       <a href="{{ '/ebook/' | relative_url }}">Books</a>
       <a href="{{ '/about/' | relative_url }}">About</a>
